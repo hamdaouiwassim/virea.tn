@@ -82,13 +82,18 @@
 html {
   scroll-behavior: smooth;
   font-size: 16px;
+  max-width: 100%;
+  overflow-x: hidden;
 }
 
 body {
   background-color: var(--bg-main);
   color: var(--text-main);
   line-height: 1.6;
+  width: 100%;
+  max-width: 100%;
   overflow-x: hidden;
+  position: relative;
   transition: background-color 0.4s ease, color 0.4s ease;
 }
 
@@ -1604,27 +1609,57 @@ footer {
     grid-template-columns: 1fr;
   }
 
-  .timeline-line {
+  /* Mobile Timeline Adaptation for LTR and RTL */
+  html[dir="rtl"] .timeline-line {
     right: 20px;
+    left: auto;
   }
 
-  .timeline-item {
+  html[dir="rtl"] .timeline-item {
     flex-direction: column;
     align-items: flex-start;
-    padding-right: 40px;
+    padding-right: 45px;
+    padding-left: 0;
   }
 
-  .timeline-time {
+  html[dir="rtl"] .timeline-time {
     width: auto;
     padding-left: 0;
     margin-bottom: 0.5rem;
   }
 
-  .timeline-node {
+  html[dir="rtl"] .timeline-node {
     position: absolute;
     right: 0;
+    left: auto;
     top: 0;
     margin-left: 0;
+  }
+
+  html[dir="ltr"] .timeline-line {
+    left: 20px;
+    right: auto;
+  }
+
+  html[dir="ltr"] .timeline-item {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-left: 45px;
+    padding-right: 0;
+  }
+
+  html[dir="ltr"] .timeline-time {
+    width: auto;
+    padding-right: 0;
+    margin-bottom: 0.5rem;
+  }
+
+  html[dir="ltr"] .timeline-node {
+    position: absolute;
+    left: 0;
+    right: auto;
+    top: 0;
+    margin-right: 0;
   }
 
   .nutrition-principles-grid, .workout-level-selector {
@@ -1647,5 +1682,39 @@ footer {
 
   .nav-wa-btn {
     padding: 0.5rem 0.8rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .section-container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .water-counter-display {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+
+  .glasses-grid {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero-title {
+    font-size: 1.8rem;
+  }
+
+  .hero-floating-badge {
+    position: static;
+    margin-top: 1rem;
+    display: inline-block;
+  }
+
+  .tracker-summary-bar {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
   }
 }
