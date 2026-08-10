@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VIREA — Votre Routine, Votre Suivi, Votre Progression</title>
+  <meta name="description" content="Bienvenue dans votre routine Virea. المستخلص الطبيعي لVirea - روتينك اليومي، متابعتك الشخصية، وتقدمك نحو حياة صحية ومتوازنة.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/virea-logo.png">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <nav class="navbar" id="navbar">
+    <!-- Reading Progress Bar -->
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+
+    <div class="nav-content">
+      <div class="nav-brand">
+        <a href="#hero" class="brand-link" aria-label="VIREA Accueil">
+          <img src="assets/virea-logo.png" alt="VIREA Logo" class="nav-logo">
+          <span class="brand-name">VIREA</span>
+        </a>
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#usage" class="nav-link" data-i18n="nav_usage"> الاستعمال</a></li>
+        <li><a href="#routine" class="nav-link" data-i18n="nav_routine">الروتين </a></li>
+        <li><a href="#nutrition" class="nav-link" data-i18n="nav_nutrition">النصائح </a></li>
+        <li><a href="#workout" class="nav-link" data-i18n="nav_workout">النشاط </a></li>
+        <li><a href="#tracker" class="nav-link" data-i18n="nav_tracker"> المتابعة</a></li>
+        <li><a href="#faq" class="nav-link" data-i18n="nav_faq">الأسئلة </a></li>
+        <li><a href="#contact" class="nav-link" data-i18n="nav_contact">التواصل</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Multilingual Language Selector (Flags Only) -->
+        <select id="langSelectBtn" class="lang-select flags-only" aria-label="Language Selector">
+          <option value="fr" title="Français" selected>🇫🇷</option>
+          <option value="ar" title="العربية">🇹🇳</option>
+          <option value="en" title="English">🇬🇧</option>
+        </select>
+
+        <button class="theme-toggle" id="themeToggleBtn" aria-label="تغيير الثيم"></button>
+        <a href="https://wa.me/21696547541?text=Bonjour%20Virea,%20je%20souhaite%20commencer%20mon%20suivi%20de%2030%20jours." target="_blank" rel="noopener" class="btn btn-whatsapp nav-wa-btn">
+          <svg class="wa-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="currentColor"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3 18.6-68.1-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+          <span class="wa-btn-text">WhatsApp</span>
+        </a>
+        <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="قائمة الملاحة">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero-section" id="hero">
+    <div class="hero-bg-decoration"></div>
+    <div class="section-container hero-grid">
+      <div class="hero-text-content">
+        
+        <h1 class="hero-title" data-i18n="hero_title">
+          Bienvenue dans votre routine Virea
+        </h1>
+        <span class="hero-subtitle-fr" data-i18n="hero_subtitle">Votre routine. Votre suivi. Votre progression.</span>
+        <p class="hero-welcome" data-i18n="hero_welcome">
+          مرحباً بك في روتين <strong>VIREA</strong> المصمم خصيصاً ليرافقك خطوة بخطوة نحو التخلص من السموم، تحسين الهضم، واستعادة الحيوية والرشاقة بطريقة طبيعية ومتوازنة.
+        </p>
+        
+        <div class="hero-cta-group">
+          <a href="https://wa.me/21696547541?text=Bonjour%20Virea,%20je%20souhaite%20commencer%20mon%20suivi%20de%2030%20jours." target="_blank" rel="noopener" class="btn btn-whatsapp" data-i18n="hero_cta_wa">
+            💬 Mon suivi WhatsApp 30 Jours
+          </a>
+          <a href="#usage" class="btn btn-outline" data-i18n="hero_cta_usage">
+            🧴 اكتشف طريقة الاستعمال (9ml)
+          </a>
+        </div>
+
+        <div class="hero-highlights">
+          <div class="highlight-item">
+            <div class="highlight-icon">✓</div>
+            <span data-i18n="hero_hl1">برنامج 30 يوماً متكاملاً</span>
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-icon">✓</div>
+            <span data-i18n="hero_hl2">متابعة شخصية مجانية</span>
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-icon">✓</div>
+            <span data-i18n="hero_hl3">نتائج ملموسة وملحوظة</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual-wrapper">
+        <div class="hero-image-card">
+          <img src="assets/hero.jpeg" alt="VIREA Routine Detox" class="hero-img">
+        </div>
+        <div class="hero-floating-badge">
+          <div class="floating-badge-icon">🌵</div>
+          <div class="floating-badge-text">
+            <strong data-i18n="hero_floating_title">9 مل يومياً</strong>
+            <span data-i18n="hero_floating_sub">سرّ الحيوية والخفة</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 1️⃣ Section 1: Comment utiliser Virea -->
+  <section class="section-container" id="usage">
+    <div class="section-header">
+      <div class="section-pill" data-i18n="s1_pill">1️⃣ Mode d'emploi</div>
+      <h2 class="section-title" data-i18n="s1_title">Comment utiliser Virea — كيفاش تستعمل المنتج</h2>
+      <p class="section-desc" data-i18n="s1_desc">خطوات بسيطة ومحددة يومياً لتحقيق أقصى فائدة من مستخلص Virea</p>
+    </div>
+
+    <!-- Usage Steps Grid -->
+    <div class="usage-grid">
+      <div class="glass-panel usage-card">
+        <span class="usage-card-step">Step 01</span>
+        <div class="usage-icon">🧴</div>
+        <h3 class="usage-card-title" data-i18n="s1_step1_title">الجرعة اليومية</h3>
+        <p class="usage-card-text" data-i18n="s1_step1_text"><strong>9 مل يومياً</strong> بدقة باستخدام المعيار المرفق مع القارورة.</p>
+      </div>
+
+      <div class="glass-panel usage-card">
+        <span class="usage-card-step">Step 02</span>
+        <div class="usage-icon">🥛</div>
+        <h3 class="usage-card-title" data-i18n="s1_step2_title">طريقة التحضير</h3>
+        <p class="usage-card-text" data-i18n="s1_step2_text">يُخلط <strong>9 مل</strong> من مستخلص Virea مع <strong>50 مل</strong> من الماء الفاتر أو العادي.</p>
+      </div>
+
+      <div class="glass-panel usage-card">
+        <span class="usage-card-step">Step 03</span>
+        <div class="usage-icon">🌅</div>
+        <h3 class="usage-card-title" data-i18n="s1_step3_title">التوقيت المثالي</h3>
+        <p class="usage-card-text" data-i18n="s1_step3_text">يُشرب يومياً على معدة فارغة صباحاً (<strong>15 إلى 20 دقيقة</strong> قبل وجبة الفطور).</p>
+      </div>
+
+      <div class="glass-panel usage-card">
+        <span class="usage-card-step">Step 04</span>
+        <div class="usage-icon">🗓️</div>
+        <h3 class="usage-card-title" data-i18n="s1_step4_title">مدة البرنامج</h3>
+        <p class="usage-card-text" data-i18n="s1_step4_text"><strong>15 يوماً متواصلة</strong> للقارورة الواحدة (البرنامج الكامل للمتابعة يستمر لمدة <strong>30 يوماً / قارورتين</strong>).</p>
+      </div>
+    </div>
+
+    <!-- Interactive 9ml Water Mixer & 20-min Timer Widget -->
+    <div class="glass-panel interactive-tool-box">
+      <div class="mixer-visual">
+        <h3 style="color: var(--gold-400); margin-bottom: 1rem;" data-i18n="mixer_title">🧪 محاكاة خلط الجرعة اليومية</h3>
+        <div class="glass-graphic">
+          <div class="water-level"></div>
+          <div class="vinegar-drop-anim"></div>
+        </div>
+        <div class="mixer-labels">
+          <span class="label-chip chip-gold">9 ml Virea</span>
+          <span class="label-chip chip-blue">+ 50 ml ماء فاتر</span>
+        </div>
+      </div>
+
+      <div class="timer-box">
+        <h3 style="color: var(--text-main); margin-bottom: 0.5rem;" data-i18n="timer_title">⏱️ موقّت الـ 20 دقيقة قبل الفطور</h3>
+        <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1rem;" data-i18n="timer_desc">اشرب الجرعة ثم ابدأ الموقّت لتناول الفطور في الوقت المثالي!</p>
+        <div class="timer-display" id="timerDisplay">20:00</div>
+        <div style="display: flex; gap: 0.75rem;">
+          <button class="btn btn-primary" id="startTimerBtn" data-i18n="timer_start">بدء الموقّت (20 دقيقة) ⏱️</button>
+          <button class="btn btn-outline" id="resetTimerBtn" style="padding: 0.5rem 1rem;" data-i18n="timer_reset">إعادة</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Precautions & Advice -->
+    <div class="section-header" style="margin-bottom: 2rem;">
+      <h3 style="font-size: 1.6rem; color: var(--gold-400);" data-i18n="precautions_header">⚠️ Précautions & Conseils (تحذيرات والنصائح مهمة)</h3>
+    </div>
+
+    <div class="precautions-grid">
+      <div class="glass-panel precaution-card">
+        <div class="precaution-icon">🫨</div>
+        <div>
+          <h4 style="color: var(--text-main); margin-bottom: 0.3rem;" data-i18n="prec_shake_title">الرجّ جيداً</h4>
+          <p style="color: var(--text-muted); font-size: 0.95rem;" data-i18n="prec_shake_text">يُرجّ المنتج جيداً قبل كل استعمال لضمان تجانس المستخلص الطبيعي.</p>
+        </div>
+      </div>
+
+      <div class="glass-panel precaution-card">
+        <div class="precaution-icon">❄️</div>
+        <div>
+          <h4 style="color: var(--text-main); margin-bottom: 0.3rem;" data-i18n="prec_store_title">الحفظ والتخزين</h4>
+          <p style="color: var(--text-muted); font-size: 0.95rem;" data-i18n="prec_store_text">يُحفظ في مكان جاف وبارد بعيداً عن أشعة الشمس المباشرة (أو في الثلاجة بعد الفتح).</p>
+        </div>
+      </div>
+
+      <!-- Water Hydration Counter Widget -->
+      <div class="glass-panel precaution-card water-tracker-card">
+        <div>
+          <h4 style="color: #38bdf8; margin-bottom: 0.3rem; display: flex; align-items: center; gap: 0.5rem;" data-i18n="water_title">
+            <span>💧</span> شرب الماء (على الأقل 2 ليتر يومياً)
+          </h4>
+          <p style="color: var(--text-muted); font-size: 0.95rem;" data-i18n="water_text">شرب كمية كافية من الماء طيلة اليوم لتعزيز عملية التخلص من السموم وتنظيف الجسم.</p>
+        </div>
+        <div class="water-counter-display">
+          <div class="glasses-grid" id="waterGlassesContainer"></div>
+          <span style="font-weight: 800; color: #38bdf8;" id="waterCountText">0/8 أكواب (0.00 ليتر)</span>
+          <button class="btn btn-outline" id="resetWaterBtn" style="padding: 0.3rem 0.8rem; font-size: 0.8rem;" data-i18n="water_reset">تصفير</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2️⃣ Section 2: Routine Quotidienne -->
+  <section class="section-container" id="routine">
+    <div class="section-header">
+      <div class="section-pill" data-i18n="s2_pill">2️⃣ Routine Quotidienne</div>
+      <h2 class="section-title" data-i18n="s2_title">Routine Quotidienne — الروتين اليومي</h2>
+      <p class="section-desc" data-i18n="s2_desc">جدول مواعيدك اليومية المنظمة للحفاظ على التوازن والنتائج المستمرة</p>
+    </div>
+
+    <!-- Period Filter Buttons -->
+    <div class="timeline-filter-bar">
+      <button class="filter-btn timeline-filter-btn active" data-filter="all" data-i18n="filter_all">الكل (Tout)</button>
+      <button class="filter-btn timeline-filter-btn" data-filter="matin" data-i18n="filter_matin">🌅 الصباح (Matin)</button>
+      <button class="filter-btn timeline-filter-btn" data-filter="apres-midi" data-i18n="filter_afternoon">☀️ الظهيرة (Après-midi)</button>
+      <button class="filter-btn timeline-filter-btn" data-filter="soir" data-i18n="filter_soir">🌙 المساء والليل (Soir)</button>
+    </div>
+
+    <!-- Timeline Wrapper -->
+    <div class="timeline-wrapper">
+      <div class="timeline-line"></div>
+
+      <!-- Item 1 -->
+      <div class="timeline-item" data-period="matin">
+        <div class="timeline-time">07:30</div>
+        <div class="timeline-node">🌅</div>
+        <div class="glass-panel timeline-card">
+          <h3 class="timeline-title" data-i18n="r1_title">جرعة Virea اليومية</h3>
+          <p class="timeline-desc" data-i18n="r1_desc">شرب 9 مل من مستخلص Virea مع 50 مل ماء فاتر على معدة فارغة.</p>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="timeline-item" data-period="matin">
+        <div class="timeline-time">07:50</div>
+        <div class="timeline-node">🥣</div>
+        <div class="glass-panel timeline-card">
+          <h3 class="timeline-title" data-i18n="r2_title">وجبة الفطور المتوازنة</h3>
+          <p class="timeline-desc" data-i18n="r2_desc">تناول فطور صباح صحي ومتوازن بعد 20 دقيقة من شرب الجرعة.</p>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="timeline-item" data-period="apres-midi">
+        <div class="timeline-time">12:30</div>
+        <div class="timeline-node">☀️</div>
+        <div class="glass-panel timeline-card">
+          <h3 class="timeline-title" data-i18n="r3_title">وجبة الغداء + شرب الماء</h3>
+          <p class="timeline-desc" data-i18n="r3_desc">وجبة غداء مغذية مع شرب كوبين من الماء للترطيب.</p>
+        </div>
+      </div>
+
+      <!-- Item 4 -->
+      <div class="timeline-item" data-period="apres-midi">
+        <div class="timeline-time">16:30</div>
+        <div class="timeline-node">🍏</div>
+        <div class="glass-panel timeline-card">
+          <h3 class="timeline-title" data-i18n="r4_title">Snack صحي (لمجة خفيفة)</h3>
+          <p class="timeline-desc" data-i18n="r4_desc">لمجة صحية خفيفة (مكسرات نية أو فاكهة موسمية) + شرب كوب ماء.</p>
+        </div>
+      </div>
+
+      <!-- Item 5 -->
+      <div class="timeline-item" data-period="soir">
+        <div class="timeline-time">18:00</div>
+        <div class="timeline-node">🏃</div>
+        <div class="glass-panel timeline-card">
+          <h3 class="timeline-title" data-i18n="r5_title">النشاط البدني اليومي</h3>
+          <p class="timeline-desc" data-i18n="r5_desc">ممارسة 20 إلى 30 دقيقة من المشي السريع أو التمارين البسيطة.</p>
+        </div>
+      </div>
+
+      <!-- Item 6 -->
+      <div class="timeline-item" data-period="soir">
+        <div class="timeline-time">20:00</div>
+        <div class="timeline-node">🥗</div>
+        <div class="glass-panel timeline-card">
+          <h3 class="timeline-title" data-i18n="r6_title">وجبة العشاء الخفيفة</h3>
+          <p class="timeline-desc" data-i18n="r6_desc">عشاء خفيف وسهل الهضم قبل النوم بساعتين على الأقل.</p>
+        </div>
+      </div>
+
+      <!-- Item 7 -->
+      <div class="timeline-item" data-period="soir">
+        <div class="timeline-time">22:30</div>
+        <div class="timeline-node">😴</div>
+        <div class="glass-panel timeline-card">
+          <h3 class="timeline-title" data-i18n="r7_title">الاسترخاء والنوم الجيد</h3>
+          <p class="timeline-desc" data-i18n="r7_desc">نوم مريح لمدة 7 إلى 8 ساعات لتجديد طاقة الجسم وتعزيز الأيض.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3️⃣ Section 3: Conseils Alimentaires -->
+  <section class="section-container" id="nutrition">
+    <div class="section-header">
+      <div class="section-pill" data-i18n="s3_pill">3️⃣ Conseils Alimentaires</div>
+      <h2 class="section-title" data-i18n="s3_title">Conseils Alimentaires — النصائح الغذائية التونسية</h2>
+      <p class="section-desc" data-i18n="s3_desc">دليل التغذية المتوازنة المتكيفة تماماً مع العادات والأكلات التونسية بدون حرمان</p>
+    </div>
+
+    <!-- Basic Principles Side-by-Side -->
+    <div class="nutrition-principles-grid">
+      <!-- Avoid Card -->
+      <div class="principle-card avoid">
+        <div class="principle-header">
+          <span>❌</span>
+          <h3 data-i18n="avoid_title">نقص من (À réduire)</h3>
+        </div>
+        <ul class="food-tags-list">
+          <li class="food-tag" data-i18n="avoid_tag1">السكريات السريعة</li>
+          <li class="food-tag" data-i18n="avoid_tag2">المقلي والمعجنات الثقيلة</li>
+          <li class="food-tag" data-i18n="avoid_tag3">العصائر المصنعة</li>
+          <li class="food-tag" data-i18n="avoid_tag4">المشروبات الغازية</li>
+        </ul>
+      </div>
+
+      <!-- Focus Card -->
+      <div class="principle-card focus">
+        <div class="principle-header">
+          <span>✅</span>
+          <h3 data-i18n="focus_title">ركّز على (À privilégier)</h3>
+        </div>
+        <ul class="food-tags-list">
+          <li class="food-tag" data-i18n="focus_tag1">الخضار الطازجة والمشوية</li>
+          <li class="food-tag" data-i18n="focus_tag2">البروتينات (بيض، دجاج، حوت، طن بالماء)</li>
+          <li class="food-tag" data-i18n="focus_tag3">الدهون الصحية (زيت زيتونة، زوزة/لوز)</li>
+          <li class="food-tag" data-i18n="focus_tag4">الحبوب الكاملة والشعير</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Tunisian Meals Tabs -->
+    <div class="meal-tabs-wrapper">
+      <div class="meal-tabs-nav">
+        <button class="meal-tab-btn active" data-target="pane-breakfast" data-i18n="tab_breakfast">🥣 Petit-déjeuner (الفطور)</button>
+        <button class="meal-tab-btn" data-target="pane-lunch" data-i18n="tab_lunch">🍽️ Déjeuner (الغداء)</button>
+        <button class="meal-tab-btn" data-target="pane-snack" data-i18n="tab_snack">🍏 Snack (اللمجة)</button>
+        <button class="meal-tab-btn" data-target="pane-dinner" data-i18n="tab_dinner">🍲 Dîner (العشاء)</button>
+      </div>
+
+      <!-- Pane 1: Breakfast -->
+      <div class="glass-panel meal-content-card meal-pane" id="pane-breakfast" style="display: grid;">
+        <div class="meal-option-box">
+          <span class="meal-option-badge" data-i18n="opt_badge1">خيار 1</span>
+          <h4 class="meal-option-title" data-i18n="b_opt1_title">فطور تقليدي صحي</h4>
+          <p class="meal-option-text" data-i18n="b_opt1_text">
+            🍳 <strong>2 بيض مسلوق</strong> + ربع خبز كامل أو شعير + مغرفة زيت زيتونة + قهوة أو تايم بدون سكر.
+          </p>
+        </div>
+        <div class="meal-option-box">
+          <span class="meal-option-badge" data-i18n="opt_badge2">خيار 2</span>
+          <h4 class="meal-option-title" data-i18n="b_opt2_title">بسيسة شعير زمنية</h4>
+          <p class="meal-option-text" data-i18n="b_opt2_text">
+            🥣 <strong>بسيسة شعير</strong> مخلطة بالماء وشوية زيت زيتونة (بدون سكر مضاف).
+          </p>
+        </div>
+      </div>
+
+      <!-- Pane 2: Lunch -->
+      <div class="glass-panel meal-content-card meal-pane" id="pane-lunch" style="display: none;">
+        <div class="meal-option-box">
+          <span class="meal-option-badge" data-i18n="opt_badge1">خيار 1</span>
+          <h4 class="meal-option-title" data-i18n="l_opt1_title">مشوي وسلاطة تونسية</h4>
+          <p class="meal-option-text" data-i18n="l_opt1_text">
+            🥗 صحن سلاطة خضراء أو سلاطة مشوية + صدر دجاج أو حوت مشوي + 4-5 مغارف كسكسي / روز / معكرونة كاملة.
+          </p>
+        </div>
+        <div class="meal-option-box">
+          <span class="meal-option-badge" data-i18n="opt_badge2">خيار 2</span>
+          <h4 class="meal-option-title" data-i18n="l_opt2_title">مرقة خضار خفيفة</h4>
+          <p class="meal-option-text" data-i18n="l_opt2_text">
+            🍲 مرقة جلبانة أو خضار (بدون برشة زيت) + قطعة بروتين (دجاج/لحم علوش ناضف) + صحن سلاطة.
+          </p>
+        </div>
+      </div>
+
+      <!-- Pane 3: Snack -->
+      <div class="glass-panel meal-content-card meal-pane" id="pane-snack" style="display: none;">
+        <div class="meal-option-box">
+          <span class="meal-option-badge" data-i18n="opt_badge_healthy">خيار صحي</span>
+          <h4 class="meal-option-title" data-i18n="s_opt1_title">لمجة الطاقة والترطيب</h4>
+          <p class="meal-option-text" data-i18n="s_opt1_text">
+            🥜 <strong>كف لوز ناي أو زوزة</strong> + كاس لبن طبيعي أو تفاحة / كرموسة / فاكهة موسمية طازجة.
+          </p>
+        </div>
+      </div>
+
+      <!-- Pane 4: Dinner -->
+      <div class="glass-panel meal-content-card meal-pane" id="pane-dinner" style="display: none;">
+        <div class="meal-option-box">
+          <span class="meal-option-badge" data-i18n="opt_badge1">خيار 1</span>
+          <h4 class="meal-option-title" data-i18n="d_opt1_title">شربة دافئة ومغذية</h4>
+          <p class="meal-option-text" data-i18n="d_opt1_text">
+            🥣 <strong>شربة دشيشة</strong> أو لسان عصفور بالخضار وقطع الدجاج أو الحوت.
+          </p>
+        </div>
+        <div class="meal-option-box">
+          <span class="meal-option-badge" data-i18n="opt_badge2">خيار 2</span>
+          <h4 class="meal-option-title" data-i18n="d_opt2_title">سلاطة بروتين غنية</h4>
+          <p class="meal-option-text" data-i18n="d_opt2_text">
+            🥗 صحن سلاطة كبير متنوع مع <strong>طن ناضف بالماء</strong> وبيضتين مسلوقتين.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4️⃣ Section 4: Activité Physique -->
+  <section class="section-container" id="workout">
+    <div class="section-header">
+      <div class="section-pill" data-i18n="s4_pill">4️⃣ Activité Physique</div>
+      <h2 class="section-title" data-i18n="s4_title">Activité Physique — النشاط البدني</h2>
+      <p class="section-desc" data-i18n="s4_desc">برنامج تدريجي بسيط ومستمر بدون الحاجة لتجهيزات معقدة أو قاعة رياضة</p>
+    </div>
+
+    <div class="workout-level-selector">
+      <!-- Beginner Level -->
+      <div class="glass-panel level-card workout-level-card level-débutant selected">
+        <span class="level-badge" data-i18n="beg_badge">🟢 Niveau Débutant (مبتدئ)</span>
+        <h3 class="level-title" data-i18n="beg_title">المشي السريع — Marche Rapide</h3>
+        <ul class="level-details-list">
+          <li>⏱️ <strong>المدة:</strong> <span data-i18n="beg_dur">25 إلى 30 دقيقة.</span></li>
+          <li>📅 <strong>التكرار:</strong> <span data-i18n="beg_freq">4 أيام في الأسبوع.</span></li>
+          <li>👟 <strong>النوع:</strong> <span data-i18n="beg_type">مشي متواصل برتم منتظم في الهواء الطلق.</span></li>
+        </ul>
+      </div>
+
+      <!-- Intermediate Level -->
+      <div class="glass-panel level-card workout-level-card level-intermédiaire">
+        <span class="level-badge" data-i18n="int_badge">🔵 Niveau Intermédiaire (متوسط)</span>
+        <h3 class="level-title" data-i18n="int_title">مشي + تمارين وزن الجسم</h3>
+        <ul class="level-details-list">
+          <li>⏱️ <strong>المدة:</strong> <span data-i18n="int_dur">40 دقيقة (20 دقيقة مشي + 20 دقيقة تمارين).</span></li>
+          <li>📅 <strong>التكرار:</strong> <span data-i18n="int_freq">5 أيام في الأسبوع.</span></li>
+          <li>💪 <strong>التمارين:</strong> <span data-i18n="int_type">Squats, Wall Push-ups, Jumping Jacks.</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Virea Tip Banner -->
+    <div class="virea-tip-banner">
+      <div class="tip-icon">💡</div>
+      <div class="tip-text" data-i18n="tip_text">
+        <strong>نصيحة Virea الذهبية:</strong> السر الحقيقي هو الاستمرارية والمواظبة اليومية وليس الإرهاق الشديد!
+      </div>
+    </div>
+  </section>
+
+  <!-- 5️⃣ Section 5: Suivi du Poids et Progrès -->
+  <section class="section-container" id="tracker">
+    <div class="section-header">
+      <div class="section-pill" data-i18n="s5_pill">5️⃣ Suivi & Progrès</div>
+      <h2 class="section-title" data-i18n="s5_title">Suivi du Poids et Progrès — جدول متابعة الوزن والقياسات</h2>
+      <p class="section-desc" data-i18n="s5_desc">سجّل وزنك وقياساتك أسبوعياً لتشاهد تطورك الحقيقي (يُحفظ تلقائياً في جهازك)</p>
+    </div>
+
+    <div class="tracker-wrapper">
+      <table class="tracker-table">
+        <thead>
+          <tr>
+            <th data-i18n="th_week">الأسبوع (Semaine)</th>
+            <th data-i18n="th_weight">الوزن (kg)</th>
+            <th data-i18n="th_waist">دورة الخصر (cm)</th>
+            <th data-i18n="th_energy">مستوى الطاقة (1-10)</th>
+            <th data-i18n="th_notes">ملاحظات (Notes)</th>
+          </tr>
+        </thead>
+        <tbody id="trackerTableBody">
+          <!-- Dynamically Rendered by main.js -->
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Summary Stats & Reset -->
+    <div class="tracker-summary-bar">
+      <div class="stat-item">
+        <span class="stat-label" data-i18n="stat_weight">تغير الوزن الكلي:</span>
+        <span class="stat-value" id="statWeightDiff">-- kg</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label" data-i18n="stat_waist">تغير دورة الخصر:</span>
+        <span class="stat-value" id="statWaistDiff">-- cm</span>
+      </div>
+      <button class="btn btn-outline" id="resetTrackerBtn" style="font-size: 0.85rem; padding: 0.5rem 1.2rem;" data-i18n="btn_reset_tracker">
+        🔄 إعادة ضبط الجدول
+      </button>
+    </div>
+  </section>
+
+  <!-- 6️⃣ Section 6: FAQ -->
+  <section class="section-container" id="faq">
+    <div class="section-header">
+      <div class="section-pill" data-i18n="s6_pill">6️⃣ FAQ</div>
+      <h2 class="section-title" data-i18n="s6_title">Foire Aux Questions — الأسئلة الشائعة</h2>
+      <p class="section-desc" data-i18n="s6_desc">إجابات عن أكثر الأسئلة تكراراً حول روتين Virea ومتابعة النتائج</p>
+    </div>
+
+    <div class="faq-list">
+      <!-- FAQ 1 -->
+      <div class="faq-item active">
+        <button class="faq-question">
+          <span data-i18n="faq1_q">س: وقتاش يظهر التغيير؟</span>
+          <span class="faq-toggle-icon">▼</span>
+        </button>
+        <div class="faq-answer" data-i18n="faq1_a">
+          ج: تبدأ في الشعور بتحسن الهضم والنشاط والخفة من الأسبوع الأول، والنتائج على الوزن ودورة الخصر تظهر بوضوح بعد 14 إلى 21 يوماً مع الالتزام بالروتين الغذائي والبدني.
+        </div>
+      </div>
+
+      <!-- FAQ 2 -->
+      <div class="faq-item">
+        <button class="faq-question">
+          <span data-i18n="faq2_q">س: شنوة نعمل إذا نسيت جرعة الصباح؟</span>
+          <span class="faq-toggle-icon">▼</span>
+        </button>
+        <div class="faq-answer" data-i18n="faq2_a">
+          ج: تنجم تاخذها قبل وجبة الغداء بـ 20 دقيقة بنفس الطريقة (9 مل من المستخلص مخلطة في 50 مل ماء فاتر).
+        </div>
+      </div>
+
+      <!-- FAQ 3 -->
+      <div class="faq-item">
+        <button class="faq-question">
+          <span data-i18n="faq3_q">س: هل لازم نتبع نظام غذائي قاسٍ؟</span>
+          <span class="faq-toggle-icon">▼</span>
+        </button>
+        <div class="faq-answer" data-i18n="faq3_a">
+          ج: لا، لا يوجد حرمان! المطلوب فقط تعديل الكميات والابتعاد عن السكريات والمقلي واتباع النصائح الموجودة في قسم التغذية التونسية.
+        </div>
+      </div>
+
+      <!-- FAQ 4 -->
+      <div class="faq-item">
+        <button class="faq-question">
+          <span data-i18n="faq4_q">س: كيفاش نتواصل مع الكوتش في الواتساب؟</span>
+          <span class="faq-toggle-icon">▼</span>
+        </button>
+        <div class="faq-answer" data-i18n="faq4_a">
+          ج: اضغط على زر "Mon suivi WhatsApp" بالأسفل وابعث رسالة فيها اسمك ورمز التفعيل الموجود مع الطلبية لبدء المتابعة المجانية فوراً.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7️⃣ Section 7: WhatsApp Suivi -->
+  <section class="section-container">
+    <div class="glass-panel whatsapp-cta-section">
+      <div class="whatsapp-icon-large">
+        <svg class="wa-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="currentColor"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3 18.6-68.1-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+      </div>
+      <h2 class="whatsapp-cta-title" data-i18n="s7_title">Rejoindre mon suivi Virea</h2>
+      <p class="whatsapp-cta-subtitle" data-i18n="s7_desc">
+        تواصل مباشرة مع الكوتش الخاص بك عبر الواتساب للحصول على متابعة يومية وتوجيهات مخصصة لمساعدتك في تحقيق هدفك!
+      </p>
+      <a href="https://wa.me/21696547541?text=Bonjour%20Virea,%20je%20souhaite%20commencer%20mon%20suivi%20de%2030%20jours." target="_blank" rel="noopener" class="btn btn-whatsapp" style="font-size: 1.2rem; padding: 1.1rem 2.5rem;" data-i18n="s7_btn">
+        <svg class="wa-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="currentColor"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3 18.6-68.1-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg> Rejoindre mon suivi Virea (WhatsApp)
+      </a>
+    </div>
+  </section>
+
+  <!-- 8️⃣ Section 8: Contact Virea & Footer -->
+  <section class="section-container" id="contact">
+    <div class="section-header">
+      <div class="section-pill" data-i18n="s8_pill">8️⃣ Contact Virea</div>
+      <h2 class="section-title" data-i18n="s8_title">Contact & Réseaux Sociaux — التواصل معنا</h2>
+      <p class="section-desc" data-i18n="s8_desc">نحن هنا للإجابة على جميع استفساراتك ومرافقتك في رحلتك</p>
+    </div>
+
+    <div class="contact-grid">
+      <!-- Phone -->
+      <div class="glass-panel contact-card">
+        <div class="contact-icon-wrapper">📞</div>
+        <span class="contact-card-title">Téléphone</span>
+        <span class="contact-card-value"><a href="tel:+21696547541">+216 96 547 541</a></span>
+      </div>
+
+      <!-- WhatsApp -->
+      <div class="glass-panel contact-card">
+        <div class="contact-icon-wrapper" style="color: var(--whatsapp-green); background: rgba(37, 211, 102, 0.15); border-color: rgba(37, 211, 102, 0.3);">
+          <svg class="wa-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="currentColor"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3 18.6-68.1-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+        </div>
+        <span class="contact-card-title">WhatsApp</span>
+        <span class="contact-card-value"><a href="https://wa.me/21696547541" target="_blank" rel="noopener">+216 96 547 541</a></span>
+      </div>
+
+      <!-- Email -->
+      <div class="glass-panel contact-card">
+        <div class="contact-icon-wrapper">✉️</div>
+        <span class="contact-card-title">Email</span>
+        <span class="contact-card-value"><a href="mailto:vireanut@gmail.com">vireanut@gmail.com</a></span>
+      </div>
+
+      <!-- Facebook -->
+      <div class="glass-panel contact-card">
+        <div class="contact-icon-wrapper" style="color: #1877f2; background: rgba(24, 119, 242, 0.15); border-color: rgba(24, 119, 242, 0.3);">📘</div>
+        <span class="contact-card-title">Facebook</span>
+        <span class="contact-card-value"><a href="https://www.facebook.com/share/1EtpGfgutz/" target="_blank" rel="noopener">Virea Tunisia</a></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="nav-brand" style="justify-content: center;">
+        <img src="assets/virea-logo.png" alt="VIREA Logo" class="nav-logo" style="height: 40px;">
+        <span class="brand-name" style="font-size: 1.2rem;">VIREA</span>
+      </div>
+      <p style="color: var(--text-muted);">
+        Votre routine. Votre suivi. Votre progression. © 2026 VIREA Tunisia. Tous droits réservés.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick Button -->
+  <a href="https://wa.me/21696547541?text=Bonjour%20Virea,%20je%20souhaite%20commencer%20mon%20suivi%20de%2030%20jours." target="_blank" rel="noopener" class="floating-whatsapp-btn" title="Rejoindre mon suivi Virea sur WhatsApp">
+    <svg class="wa-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="currentColor"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3 18.6-68.1-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+  </a>
+
+  <!-- JavaScript Bundle & Multilingual Dictionary -->
+  <script src="js/translations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
