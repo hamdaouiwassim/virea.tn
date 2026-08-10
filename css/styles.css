@@ -1668,20 +1668,16 @@ footer {
 }
 
 @media (max-width: 768px) {
+  .nav-wa-btn {
+    display: none !important;
+  }
+
   .hero-title {
     font-size: 2.1rem;
   }
 
   .section-title {
     font-size: 1.8rem;
-  }
-
-  .wa-btn-text {
-    display: none;
-  }
-
-  .nav-wa-btn {
-    padding: 0.5rem 0.8rem;
   }
 }
 
