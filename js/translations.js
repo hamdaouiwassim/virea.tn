@@ -1,5 +1,5 @@
 /* ==========================================================================
-   VIREA — Multilingual Dictionary (AR, FR, EN)
+   NORYVA — Multilingual Dictionary (AR, FR, EN)
    ========================================================================== */
 
 const translations = {
@@ -15,10 +15,10 @@ const translations = {
     nav_status: "30 Jours Suivi",
     
     // Hero
-    hero_badge: "🌿 مستخلص Virea الطبيعي 100%",
-    hero_title: "مرحبا بك في روتينك Virea",
+    hero_badge: "🌿 مستخلص Noryva الطبيعي 100%",
+    hero_title: "مرحبا بك في روتينك Noryva",
     hero_subtitle: "روتينك. متابعتك. تقدمك.",
-    hero_welcome: "مرحباً بك في روتين <strong>VIREA</strong> المصمم خصيصاً ليرافقك خطوة بخطوة نحو التخلص من السموم، تحسين الهضم، واستعادة الحيوية والرشاقة بطريقة طبيعية ومتوازنة.",
+    hero_welcome: "مرحباً بك في روتين <strong>NORYVA</strong> المصمم خصيصاً ليرافقك خطوة بخطوة نحو التخلص من السموم، تحسين الهضم، واستعادة الحيوية والرشاقة بطريقة طبيعية ومتوازنة.",
     hero_cta_wa: "💬 متابعة لمدّة 30 يوما",
     hero_cta_usage: "🧴 اكتشف طريقة الاستعمال (9ml)",
     hero_hl1: "برنامج 30 يوماً متكاملاً",
@@ -29,12 +29,12 @@ const translations = {
 
     // Section 1: Usage
     s1_pill: "1️⃣ Mode d'emploi",
-    s1_title: "Comment utiliser Virea — كيفاش تستعمل المنتج",
-    s1_desc: "خطوات بسيطة ومحددة يومياً لتحقيق أقصى فائدة من مستخلص Virea",
+    s1_title: "Comment utiliser Noryva — كيفاش تستعمل المنتج",
+    s1_desc: "خطوات بسيطة ومحددة يومياً لتحقيق أقصى فائدة من مستخلص Noryva",
     s1_step1_title: "الجرعة اليومية",
     s1_step1_text: "9 مل يومياً بدقة باستخدام المعيار المرفق مع القارورة.",
     s1_step2_title: "طريقة التحضير",
-    s1_step2_text: "يُخلط 9 مل من مستخلص Virea مع 50 مل من الماء الفاتر أو العادي.",
+    s1_step2_text: "يُخلط 9 مل من مستخلص Noryva مع 50 مل من الماء الفاتر أو العادي.",
     s1_step3_title: "التوقيت المثالي",
     s1_step3_text: "يُشرب يومياً على معدة فارغة صباحاً (15 إلى 20 دقيقة قبل وجبة الفطور).",
     s1_step4_title: "مدة البرنامج",
@@ -70,8 +70,8 @@ const translations = {
     filter_soir: "🌙 المساء والليل (Soir)",
 
     // Routine Items
-    r1_title: "جرعة Virea اليومية",
-    r1_desc: "شرب 9 مل من مستخلص Virea مع 50 مل ماء فاتر على معدة فارغة.",
+    r1_title: "جرعة Noryva اليومية",
+    r1_desc: "شرب 9 مل من مستخلص Noryva مع 50 مل ماء فاتر على معدة فارغة.",
     r2_title: "وجبة الفطور المتوازنة",
     r2_desc: "تناول فطور صباح صحي ومتوازن بعد 20 دقيقة من شرب الجرعة.",
     r3_title: "وجبة الغداء + شرب الماء",
@@ -141,7 +141,7 @@ const translations = {
     int_dur: "40 دقيقة (20 دقيقة مشي + 20 دقيقة تمارين).",
     int_freq: "5 أيام في الأسبوع.",
     int_type: "Squats, Wall Push-ups, Jumping Jacks.",
-    tip_text: "<strong>نصيحة Virea الذهبية:</strong> السر الحقيقي هو الاستمرارية والمواظبة اليومية وليس الإرهاق الشديد!",
+    tip_text: "<strong>نصيحة Noryva الذهبية:</strong> السر الحقيقي هو الاستمرارية والمواظبة اليومية وليس الإرهاق الشديد!",
 
     // Section 5: Tracker
     s5_pill: "5️⃣ Suivi & Progrès",
@@ -170,7 +170,7 @@ const translations = {
     // Section 6: FAQ
     s6_pill: "6️⃣ FAQ",
     s6_title: "Foire Aux Questions — الأسئلة الشائعة",
-    s6_desc: "إجابات عن أكثر الأسئلة تكراراً حول روتين Virea ومتابعة النتائج",
+    s6_desc: "إجابات عن أكثر الأسئلة تكراراً حول روتين Noryva ومتابعة النتائج",
     faq1_q: "س: وقتاش يظهر التغيير؟",
     faq1_a: "ج: تبدأ في الشعور بتحسن الهضم والنشاط والخفة من الأسبوع الأول، والنتائج على الوزن ودورة الخصر تظهر بوضوح بعد 14 إلى 21 يوماً مع الالتزام بالروتين الغذائي والبدني.",
     faq2_q: "س: شنوة نعمل إذا نسيت جرعة الصباح؟",
@@ -181,10 +181,10 @@ const translations = {
     faq4_a: "ج: اضغط على زر \"Mon suivi WhatsApp\" بالأسفل وابعث رسالة فيها اسمك ورمز التفعيل الموجود مع الطلبية لبدء المتابعة المجانية فوراً.",
 
     // Section 7 & 8: Contact
-    s7_title: "Rejoindre mon suivi Virea",
+    s7_title: "Rejoindre mon suivi Noryva",
     s7_desc: "تواصل مباشرة مع الكوتش الخاص بك عبر الواتساب للحصول على متابعة يومية وتوجيهات مخصصة لمساعدتك في تحقيق هدفك!",
-    s7_btn: "💬 Rejoindre mon suivi Virea (WhatsApp)",
-    s8_pill: "8️⃣ Contact Virea",
+    s7_btn: "💬 Rejoindre mon suivi Noryva (WhatsApp)",
+    s8_pill: "8️⃣ Contact Noryva",
     s8_title: "Contact & Réseaux Sociaux — التواصل معنا",
     s8_desc: "نحن هنا للإجابة على جميع استفساراتك ومرافقتك في رحلتك"
   },
@@ -202,9 +202,9 @@ const translations = {
 
     // Hero
     hero_badge: "🌿 Extrait 100% Naturel de Figue de Barbarie",
-    hero_title: "Bienvenue dans votre routine Virea",
+    hero_title: "Bienvenue dans votre routine Noryva",
     hero_subtitle: "Votre routine. Votre suivi. Votre progression.",
-    hero_welcome: "Bienvenue dans votre routine <strong>VIREA</strong> conçue spécialement pour vous accompagner pas à pas vers la détoxification, une meilleure digestion et une vitalité retrouvée.",
+    hero_welcome: "Bienvenue dans votre routine <strong>NORYVA</strong> conçue spécialement pour vous accompagner pas à pas vers la détoxification, une meilleure digestion et une vitalité retrouvée.",
     hero_cta_wa: "💬 Mon suivi WhatsApp 30 Jours",
     hero_cta_usage: "🧴 Découvrir le mode d'emploi (9ml)",
     hero_hl1: "Programme 30 Jours Complet",
@@ -215,12 +215,12 @@ const translations = {
 
     // Section 1: Usage
     s1_pill: "1️⃣ Mode d'emploi",
-    s1_title: "Comment utiliser Virea — Mode d'emploi",
+    s1_title: "Comment utiliser Noryva — Mode d'emploi",
     s1_desc: "Des étapes simples et quotidiennes pour maximiser les bienfaits de l'extrait de figue de Barbarie",
     s1_step1_title: "Dosage Quotidien",
     s1_step1_text: "9 ml par jour mesurés précisément avec le bouchon doseur.",
     s1_step2_title: "Préparation",
-    s1_step2_text: "Mélanger 9 ml d'extrait Virea dans 50 ml d'eau tiède ou tempérée.",
+    s1_step2_text: "Mélanger 9 ml d'extrait Noryva dans 50 ml d'eau tiède ou tempérée.",
     s1_step3_title: "Moment Idéal",
     s1_step3_text: "À consommer chaque matin à jeun (15 à 20 minutes avant le petit-déjeuner).",
     s1_step4_title: "Durée du Programme",
@@ -248,7 +248,7 @@ const translations = {
 
     // Section 2: Routine
     s2_pill: "2️⃣ Routine Quotidienne",
-    s2_title: "Routine Quotidienne Virea",
+    s2_title: "Routine Quotidienne Noryva",
     s2_desc: "Votre calendrier quotidien structuré pour maintenir l'équilibre et des résultats durables",
     filter_all: "Tout",
     filter_matin: "🌅 Matin",
@@ -256,8 +256,8 @@ const translations = {
     filter_soir: "🌙 Soir",
 
     // Routine Items
-    r1_title: "Dose quotidienne Virea",
-    r1_desc: "Prendre 9 ml d'extrait Virea mélangés dans 50 ml d'eau tiède à jeun.",
+    r1_title: "Dose quotidienne Noryva",
+    r1_desc: "Prendre 9 ml d'extrait Noryva mélangés dans 50 ml d'eau tiède à jeun.",
     r2_title: "Petit-déjeuner équilibré",
     r2_desc: "Prendre un petit-déjeuner sain et équilibré 20 minutes après la dose.",
     r3_title: "Déjeuner + Hydratation",
@@ -327,7 +327,7 @@ const translations = {
     int_dur: "40 minutes (20 min marche + 20 min exercices).",
     int_freq: "5 jours par semaine.",
     int_type: "Squats, Wall Push-ups, Jumping Jacks.",
-    tip_text: "<strong>Conseil d'or Virea :</strong> Le vrai secret est la régularité quotidienne et non l'épuisement !",
+    tip_text: "<strong>Conseil d'or Noryva :</strong> Le vrai secret est la régularité quotidienne et non l'épuisement !",
 
     // Section 5: Tracker
     s5_pill: "5️⃣ Suivi & Progrès",
@@ -356,7 +356,7 @@ const translations = {
     // Section 6: FAQ
     s6_pill: "6️⃣ FAQ",
     s6_title: "Foire Aux Questions",
-    s6_desc: "Réponses aux questions les plus fréquentes sur la routine Virea",
+    s6_desc: "Réponses aux questions les plus fréquentes sur la routine Noryva",
     faq1_q: "Q : Quand verrai-je les premiers changements ?",
     faq1_a: "R : Vous ressentirez une amélioration de la digestion et une sensation de légèreté dès la 1ère semaine. Les résultats visibles sur le poids et la taille apparaissent sous 14 à 21 jours.",
     faq2_q: "Q : Que faire si j'oublie la dose du matin ?",
@@ -367,10 +367,10 @@ const translations = {
     faq4_a: "R : Cliquez sur le bouton « Mon suivi WhatsApp » ci-dessous et envoyez votre nom et code de commande.",
 
     // Section 7 & 8: Contact
-    s7_title: "Rejoindre mon suivi Virea",
+    s7_title: "Rejoindre mon suivi Noryva",
     s7_desc: "Échangez directement avec votre coach dédié sur WhatsApp pour un accompagnement quotidien gratuit !",
-    s7_btn: "💬 Rejoindre mon suivi Virea (WhatsApp)",
-    s8_pill: "8️⃣ Contact Virea",
+    s7_btn: "💬 Rejoindre mon suivi Noryva (WhatsApp)",
+    s8_pill: "8️⃣ Contact Noryva",
     s8_title: "Contact & Réseaux Sociaux",
     s8_desc: "Nous sommes à votre disposition pour répondre à toutes vos questions"
   },
@@ -388,9 +388,9 @@ const translations = {
 
     // Hero
     hero_badge: "🌿 100% Natural Prickly Pear Vinegar Extract",
-    hero_title: "Welcome to Your Virea Routine",
+    hero_title: "Welcome to Your Noryva Routine",
     hero_subtitle: "Your routine. Your tracking. Your progress.",
-    hero_welcome: "Welcome to your <strong>VIREA</strong> routine, designed to guide you step-by-step toward detox, improved digestion, and natural vitality.",
+    hero_welcome: "Welcome to your <strong>NORYVA</strong> routine, designed to guide you step-by-step toward detox, improved digestion, and natural vitality.",
     hero_cta_wa: "💬 Start 30-Day WhatsApp Tracking",
     hero_cta_usage: "🧴 How to Use (9ml)",
     hero_hl1: "30-Day Full Program",
@@ -401,12 +401,12 @@ const translations = {
 
     // Section 1: Usage
     s1_pill: "1️⃣ How to Use",
-    s1_title: "How to Use Virea — Usage Instructions",
+    s1_title: "How to Use Noryva — Usage Instructions",
     s1_desc: "Simple daily steps to maximize the benefits of prickly pear vinegar extract",
     s1_step1_title: "Daily Dosage",
     s1_step1_text: "9 ml daily using the precision cap provided.",
     s1_step2_title: "Preparation",
-    s1_step2_text: "Mix 9 ml of Virea extract with 50 ml of lukewarm or room-temperature water.",
+    s1_step2_text: "Mix 9 ml of Noryva extract with 50 ml of lukewarm or room-temperature water.",
     s1_step3_title: "Ideal Timing",
     s1_step3_text: "Drink daily on an empty stomach in the morning (15 to 20 minutes before breakfast).",
     s1_step4_title: "Program Duration",
@@ -434,7 +434,7 @@ const translations = {
 
     // Section 2: Routine
     s2_pill: "2️⃣ Daily Routine",
-    s2_title: "Virea Daily Routine Schedule",
+    s2_title: "Noryva Daily Routine Schedule",
     s2_desc: "Your structured daily timetable for consistent balance and results",
     filter_all: "All",
     filter_matin: "🌅 Morning",
@@ -442,8 +442,8 @@ const translations = {
     filter_soir: "🌙 Evening & Night",
 
     // Routine Items
-    r1_title: "Daily Virea Dose",
-    r1_desc: "Drink 9 ml Virea extract mixed in 50 ml water on an empty stomach.",
+    r1_title: "Daily Noryva Dose",
+    r1_desc: "Drink 9 ml Noryva extract mixed in 50 ml water on an empty stomach.",
     r2_title: "Balanced Breakfast",
     r2_desc: "Enjoy a healthy breakfast 20 minutes after drinking your dose.",
     r3_title: "Lunch + Hydration",
@@ -513,7 +513,7 @@ const translations = {
     int_dur: "40 minutes (20 min walk + 20 min exercises).",
     int_freq: "5 days per week.",
     int_type: "Squats, Wall Push-ups, Jumping Jacks.",
-    tip_text: "<strong>Virea Golden Tip:</strong> Consistency and daily routine are the true key, not extreme exhaustion!",
+    tip_text: "<strong>Noryva Golden Tip:</strong> Consistency and daily routine are the true key, not extreme exhaustion!",
 
     // Section 5: Tracker
     s5_pill: "5️⃣ Progress Tracker",
@@ -542,7 +542,7 @@ const translations = {
     // Section 6: FAQ
     s6_pill: "6️⃣ FAQ",
     s6_title: "Frequently Asked Questions",
-    s6_desc: "Answers to common questions about the Virea routine",
+    s6_desc: "Answers to common questions about the Noryva routine",
     faq1_q: "Q: When will I see results?",
     faq1_a: "A: You will feel lightness and digestion improvements in Week 1. Visible weight and waist results appear within 14-21 days.",
     faq2_q: "Q: What if I miss my morning dose?",
@@ -553,10 +553,10 @@ const translations = {
     faq4_a: "A: Click the \"Join WhatsApp Coaching\" button below and send your name and order code.",
 
     // Section 7 & 8: Contact
-    s7_title: "Join My Virea Coaching",
-    s7_desc: "Connect directly with your personal Virea coach on WhatsApp for daily guidance!",
-    s7_btn: "💬 Join My Virea Coaching (WhatsApp)",
-    s8_pill: "8️⃣ Contact Virea",
+    s7_title: "Join My Noryva Coaching",
+    s7_desc: "Connect directly with your personal Noryva coach on WhatsApp for daily guidance!",
+    s7_btn: "💬 Join My Noryva Coaching (WhatsApp)",
+    s8_pill: "8️⃣ Contact Noryva",
     s8_title: "Contact & Social Media",
     s8_desc: "We are here to answer all your questions and support your wellness journey"
   }
